@@ -1,0 +1,7 @@
+Throwaway file to show the hidden characters check failing. Do not merge.
+
+zero width space between the brackets: [​]
+right-to-left override: if (isAdmin) ‮ } ⁦// check
+private use character: ''
+variation selector after a letter: a️
+visible text that is fine: ≥ μ ไทย
